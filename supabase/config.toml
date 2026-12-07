@@ -1,0 +1,6 @@
+project_id = "cleanflow"
+
+[functions.create-order]
+# This endpoint is intentionally callable by visitors without an account.
+# It validates its payload and writes using a server-only secret.
+verify_jwt = false
